@@ -34,24 +34,22 @@
   <script>
     // Configuration options for the consent widget
     window.consentWidgetConfig = {
-      consentFormId: "db3f8e32-3883-4ede-92f5-3c7b386b08b3",
-      apiDomain: "https://xyztech.pre-dataprivacy.com",
-      apiUrl: "https://xyztech.pre-dataprivacy.com/cpm-api/open-api/v1/consent/v1/getConsentFormById",
-      submitApiUrl: "https://xyztech.pre-dataprivacy.com/cpm-api/open-api/v1/consent/v1/createOrUpdateConsent",
-      tenantToken: "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJiMmEyNDZiYS1lZWNjLTQ4NTMtYmU5Zi00NGRiYWQ3NTUzZGMiLCJwcm9kdWN0IjoiQ29uc2VudCBNYW5hZ21lbnQiLCJzY29wZSI6ImFjY2VzcyIsImlhdCI6MTc5NjM1NzcyOCwiZXhwIjoxNzk2NDQ0MTI4fQ.VtnZATCzLooK2FCWZ_XxV38sUwS8CBMrjEilB0eFVhw",
-      signatureServiceUrl: "https://xyztech.pre-dataprivacy.com/cpm-sign",
+      consentFormId: "7055a2a5-0bc2-4330-8301-7fac281fe23d",
+      apiDomain: "https://perf.pre-dataprivacy.com",
+      apiUrl: "https://perf.pre-dataprivacy.com/cpm-api/open-api/v1/consent/v1/getConsentFormById",
+      submitApiUrl: "https://perf.pre-dataprivacy.com/cpm-api/open-api/v1/consent/v1/createOrUpdateConsent",
+      tenantToken: "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI5ZDBiNjBlNi04NzhlLTQ0ZDctYWU0YS03MGQwMmY5ZmFhOTEiLCJwcm9kdWN0IjoiQ29uc2VudCBNYW5hZ21lbnQiLCJzY29wZSI6ImFjY2VzcyIsImlhdCI6MTc5NjgwNzUxMiwiZXhwIjoxNzk2ODkzOTEyfQ.zipHazIgsds63fT9tVbf0OjkPBEbgIgcV53sUElauEU",
+      signatureServiceUrl: "https://perf.pre-dataprivacy.com/cpm-sign",
       dataPrincipalId: [
         {
           key: "email",
-          value: "unique04@yopmail.com"
+          value: "demo123@yopmail.com"
         }
       ],
       customAttributes: {
-        "ticketID": "",
-        "registration ID": "",
-        "name": "",
-        "Test_3.1.5 release": "",
-        "Communication Channel": ""
+        "Test": "",
+        "vapt": "",
+        "ndnd": ""
       },
       showButtons: true,
       showLanguageDropdown: true,
@@ -68,10 +66,10 @@
       // Do not pass them in the page URL.
       // The user taps Generate OTP, enters the OTP and taps Verify and Submit: one tap verifies the OTP and saves
       // the consent. An OTP form has no separate Submit / Cancel button.
-      mobile: "",
-      email: "",
-      sendOtpApiUrl: "https://xyztech.pre-dataprivacy.com/cpm-api/open-api/v1/consent/v1/sendOtp",
-      verifyOtpApiUrl: "https://xyztech.pre-dataprivacy.com/cpm-api/open-api/v1/consent/v1/verifyOtp",
+      mobile: "9850855074",
+      email: "email234@yopmail.com",
+      sendOtpApiUrl: "https://perf.pre-dataprivacy.com/cpm-api/open-api/v1/consent/v1/sendOtp",
+      verifyOtpApiUrl: "https://perf.pre-dataprivacy.com/cpm-api/open-api/v1/consent/v1/verifyOtp",
       // Called once after the consent is saved; response.consentCapturedAt has the consent date and timestamp.
       onConsentSubmitted: function (response) {
         // e.g. store response.consentCapturedAt or enable a button on this page
